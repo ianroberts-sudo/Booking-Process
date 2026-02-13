@@ -1,0 +1,5 @@
+{
+  "name": "DockFlow - Smart Delivery Management",
+  "description": "Intelligent delivery booking system that validates paperwork against purchase orders using Gemini AI and manages dock scheduling.",
+  "requestFramePermissions": []
+}
